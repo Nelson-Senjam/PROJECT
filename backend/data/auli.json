@@ -1,0 +1,37 @@
+{
+  "name": "Auli",
+  "district": "Chamoli, Uttarakhand",
+  "elevation_m": "~2,800–2,909",
+  "description": "Auli is a premier Himalayan ski resort in Chamoli district, Uttarakhand, famous for its snow-covered slopes, panoramic views of Nanda Devi and Trishul peaks, and year-round trekking opportunities.",
+  "best_time_skiing": "January–March",
+  "best_time_nature": "October–March",
+  "attractions": [
+    "Auli Ropeway: 4.15 km ride from Joshimath, one of Asia’s longest ropeways, offering stunning Himalayan views.",
+    "Artificial Lake: Maintains snow on ski slopes; scenic reflections of peaks.",
+    "Gurso Bugyal & Kwani Bugyal: Alpine meadows ideal for trekking.",
+    "Chattrakund & Chenab Lakes: Crystal-clear high-altitude lakes.",
+    "Nanda Devi National Park & Valley of Flowers: UNESCO World Heritage sites accessible from Auli.",
+    "Trishul Peak Viewpoint: Famous for mountaineering and skiing expeditions."
+  ],
+  "activities": [
+    "Skiing: Slopes suitable for both beginners and professionals; winter sports competitions organized by GMVNL.",
+    "Trekking Routes: Gorson Bugyal, Pangerchulla Summit, Tapovan, and Hemkund Sahib.",
+    "Camping & Hiking: Meadows and forests of oak and conifers provide excellent trails."
+  ],
+  "history_culture": [
+    "Adi Shankaracharya: Established Jyotir Math (Joshimath) nearby in the 8th century.",
+    "Trade Route: Historically used by Tibetan and Mongolian tribes with yaks and horses.",
+    "Cultural Heritage: Known for handicrafts, Garhwali traditions, and visits by eminent personalities."
+  ],
+  "climate_snapshot": [
+    {"month":"Jan","avg_max":"2.5°C","avg_min":"-7.6°C","notes":"Heavy snow, skiing peak"},
+    {"month":"Apr","avg_max":"10.9°C","avg_min":"-0.7°C","notes":"Pleasant trekking weather"},
+    {"month":"Jul","avg_max":"17.5°C","avg_min":"11.9°C","notes":"Monsoon, avoid travel"},
+    {"month":"Dec","avg_max":"6.4°C","avg_min":"-4.2°C","notes":"Snowfall begins"}
+  ],
+  "travel_tips": [
+    "Access: Reach via Joshimath (connected by road from Rishikesh/Haridwar). Ropeway or 16 km road to Auli.",
+    "Stay Options: GMVNL guesthouses, eco huts, and private resorts.",
+    "Budget: Ropeway tickets ~₹1,000 (adult), ₹500 (child)"
+  ]
+}

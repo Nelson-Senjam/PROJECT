@@ -1,0 +1,15 @@
+{
+  "name": "Valley of Flowers",
+  "keywords": ["valley of flowers", "valley"],
+  "description": "Valley of Flowers is a UNESCO World Heritage Site famous for its colorful alpine flowers and rich biodiversity. It is located within the Nanda Devi Biosphere Reserve. During the monsoon season, the valley becomes covered with hundreds of flower species.",
+  "location": "Chamoli District",
+  "altitude": "3,658 m (12,000 ft)",
+  "distances": [
+    "Distance from Dehradun: ~300 km + trek",
+    "Distance from Haridwar: ~290 km + trek"
+  ],
+  "best_time": "July–September",
+  "activities": ["Trekking", "Nature Walks", "Photography", "Bird Watching"],
+  "budget": "₹8,000–₹15,000 per person",
+  "hotel_range": "₹1,000–₹4,000 per night"
+}

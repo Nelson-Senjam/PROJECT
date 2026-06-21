@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Loktak Lake",
+    "location": "Manipur",
+    "description": "Largest freshwater lake in Northeast India.",
+    "category": "Nature"
+  },
+  {
+    "name": "Kangla Fort",
+    "location": "Imphal",
+    "description": "Historic fort and former royal palace.",
+    "category": "History"
+  },
+  {
+    "name": "Keibul Lamjao National Park",
+    "location": "Bishnupur",
+    "description": "World's only floating national park.",
+    "category": "Wildlife"
+  }
+]

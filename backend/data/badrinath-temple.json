@@ -1,0 +1,15 @@
+{
+  "name": "Badrinath Temple",
+  "keywords": ["badrinath temple", "badrinath"],
+  "description": "Badrinath Temple is a sacred Hindu temple dedicated to Lord Vishnu. It is one of the four Char Dham pilgrimage sites in India. The temple is located between the Nar and Narayan mountain ranges.",
+  "location": "Chamoli District",
+  "altitude": "3,133 m (10,279 ft)",
+  "distances": [
+    "Distance from Dehradun: ~330 km",
+    "Distance from Haridwar: ~320 km"
+  ],
+  "best_time": "May–June, September–October",
+  "activities": ["Pilgrimage", "Sightseeing", "Trekking", "Mana Village Visit"],
+  "budget": "₹7,000–₹18,000 per person",
+  "hotel_range": "₹1,000–₹6,000 per night"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nainital Lake",
+  "keywords": ["nainital lake", "nainital"],
+  "description": "Nainital Lake is a natural freshwater lake located in the heart of Nainital city, Uttarakhand. It is one of the most famous hill station attractions in India and is often called the 'Emerald Lake of Uttarakhand.' The lake is surrounded by green hills and offers scenic views throughout the year.",
+  "location": "Nainital, Kumaon Region",
+  "altitude": "2,084 m (6,837 ft)",
+  "distances": [
+    "Distance from Dehradun: ~285 km",
+    "Distance from Haridwar: ~275 km"
+  ],
+  "best_time": "March–June, September–November",
+  "activities": ["Boating", "Ropeway Ride", "Shopping", "Horse Riding"],
+  "budget": "₹4,000–₹10,000 per person",
+  "hotel_range": "₹1,500–₹8,000 per night"
+}

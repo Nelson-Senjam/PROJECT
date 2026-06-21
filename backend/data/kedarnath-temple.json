@@ -1,0 +1,15 @@
+{
+  "name": "Kedarnath Temple",
+  "keywords": ["kedarnath temple", "kedarnath"],
+  "description": "Kedarnath Temple is one of the holiest Hindu pilgrimage sites dedicated to Lord Shiva. It is one of the 12 Jyotirlingas and forms part of the Char Dham Yatra. The temple is situated amidst snow-capped Himalayan peaks.",
+  "location": "Rudraprayag District",
+  "altitude": "3,583 m (11,755 ft)",
+  "distances": [
+    "Distance from Dehradun: ~250 km to Gaurikund + 16 km trek",
+    "Distance from Haridwar: ~240 km + trek"
+  ],
+  "best_time": "May–June, September–October",
+  "activities": ["Trekking", "Pilgrimage", "Helicopter Ride", "Photography"],
+  "budget": "₹8,000–₹20,000 per person",
+  "hotel_range": "₹800–₹5,000 per night"
+}
